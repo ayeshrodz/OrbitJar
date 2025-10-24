@@ -1,0 +1,3 @@
+- Build: `mvn -DskipTests package`
+- Run:   `mvn spring-boot:run` or `java -jar target/*.jar`
+- App opens on port 8080 (auto-forwarded)
